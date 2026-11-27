@@ -3,21 +3,21 @@
 ======================================== */
 
 :root {
-  --background: #f5f8fa;
-  --background-sub: #eaf2f8;
-  --background-accent: #d7e7f2;
+  --background: #f6f8f6;
+  --background-sub: #ebf1ed;
+  --background-accent: #d8e6de;
   --text-main: #17191b;
   --text-body: #2f3336;
   --text-sub: #4d5357;
-  --accent: #4b89b8;
-  --accent-light: #79a9cc;
-  --accent-dark: #326b95;
-  --border: #d8dee3;
+  --accent: #4a7a66;
+  --accent-light: #7fa595;
+  --accent-dark: #345a4b;
+  --border: #d9dfdb;
   --ink: #17191b;
   --ink-soft: #25292d;
   --white: #ffffff;
   --content-width: 1080px;
-  --shadow: 0 18px 50px rgba(50, 107, 149, 0.1);
+  --shadow: 0 18px 50px rgba(52, 90, 75, 0.1);
 }
 
 * {
@@ -81,7 +81,7 @@ a {
   top: 0;
   z-index: 100;
   width: 100%;
-  background-color: rgba(75, 137, 184, 0.97);
+  background-color: rgba(74, 122, 102, 0.97);
   border-bottom: 1px solid rgba(255, 255, 255, 0.16);
   backdrop-filter: blur(16px);
 }
